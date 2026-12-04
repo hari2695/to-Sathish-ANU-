@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<!-- saved from url=(0065)file:///C:/Users/Hariprasath%20S/Downloads/Hari%20protfolio.html# -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hariprasath Sridharan • Premium Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+
+<link href="./Hariprasath Sridharan • Premium Portfolio_files/css2" rel="stylesheet">
+
+<style>
+
+/* ======================================
+GLOBAL
+====================================== */
+
+:root{
+
+    --bg:#050505;
+    --card:#101010;
+    --line:rgba(255,255,255,.08);
+    --soft:#9ca3af;
+    --white:#ffffff;
+    --gold:#d4a85f;
+
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:var(--bg);
+    color:white;
+    font-family:'Inter',sans-serif;
+    overflow-x:hidden;
+
+}
+
+/* ======================================
+BACKGROUND
+====================================== */
+
+.background{
+
+    position:fixed;
+    inset:0;
+    z-index:-3;
+
+    background:
+    radial-gradient(circle at top left, rgba(124,58,237,.14), transparent 25%),
+    radial-gradient(circle at bottom right, rgba(0,194,255,.12), transparent 25%),
+    radial-gradient(circle at center, rgba(212,168,95,.05), transparent 35%),
+    #050505;
+
+}
+
+.grid{
+
+    position:fixed;
+    inset:0;
+    z-index:-2;
+
+    background-image:
+    linear-gradient(rgba(255,255,255,.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.02) 1px, transparent 1px);
+
+    background-size:70px 70px;
+
+    mask-image:radial-gradient(circle at center, black 30%, transparent 85%);
+
+}
+
+/* ======================================
+NAVBAR
+====================================== */
+
+nav{
+
+    width:100%;
+    padding:28px 8%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    position:fixed;
+    top:0;
+
+    z-index:999;
+
+    backdrop-filter:blur(16px);
+
+    background:rgba(0,0,0,.25);
+
+    border-bottom:1px solid rgba(255,255,255,.05);
+
+}
+
+.logo{
+
+    font-size:34px;
+    font-family:'Syne',sans-serif;
+    font-weight:800;
+
+}
+
+.logo span{
+
+    color:var(--gold);
+
+}
+
+nav ul{
+
+    display:flex;
+    list-style:none;
+    gap:40px;
+
+}
+
+nav ul li a{
+
+    text-decoration:none;
+    color:#d1d5db;
+    transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+    color:white;
+
+}
+
+/* ======================================
+HERO
+====================================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:150px 8% 80px;
+
+}
+
+.hero-wrapper{
+
+    width:100%;
+    max-width:1500px;
+
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+
+    gap:90px;
+    align-items:center;
+
+}
+
+/* ======================================
+LEFT SIDE
+====================================== */
+
+.tag{
+
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+
+    padding:14px 22px;
+
+    border-radius:100px;
+
+    background:rgba(255,255,255,.03);
+
+    border:1px solid rgba(255,255,255,.06);
+
+    color:#d1d5db;
+
+    margin-bottom:35px;
+
+}
+
+.dot{
+
+    width:10px;
+    height:10px;
+
+    border-radius:50%;
+
+    background:var(--gold);
+
+    box-shadow:0 0 20px var(--gold);
+
+}
+
+.hero h1{
+
+    font-size:95px;
+    line-height:.92;
+
+    margin-bottom:35px;
+
+    font-family:'Syne',sans-serif;
+
+    letter-spacing:-4px;
+
+}
+
+/* ======================================
+TYPING EFFECT
+====================================== */
+
+.typing{
+
+    position:relative;
+    display:inline-block;
+
+    background:
+    linear-gradient(
+    to right,
+    #ffffff,
+    #d4a85f,
+    #ffffff
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+}
+
+.typing::after{
+
+    content:"";
+    position:absolute;
+
+    right:-8px;
+    top:8px;
+
+    width:3px;
+    height:85%;
+
+    background:#d4a85f;
+
+    animation:blink .10s infinite;
+
+}
+
+@keyframes blink{
+
+    0%{
+        opacity:1;
+    }
+
+    50%{
+        opacity:0;
+    }
+
+    100%{
+        opacity:1;
+    }
+
+}
+
+.hero p{
+
+    font-size:18px;
+    line-height:2;
+
+    color:var(--soft);
+
+    margin-bottom:45px;
+
+    max-width:700px;
+
+}
+
+/* ======================================
+BUTTONS
+====================================== */
+
+.buttons{
+
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+
+}
+
+.btn{
+
+    padding:18px 34px;
+
+    border-radius:18px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.primary{
+
+    background:
+    linear-gradient(
+    145deg,
+    #181818,
+    #101010
+    );
+
+    border:1px solid rgba(255,255,255,.08);
+
+    color:white;
+
+    box-shadow:
+    0 10px 40px rgba(0,0,0,.5);
+
+}
+
+.primary:hover{
+
+    transform:translateY(-5px);
+
+    border-color:rgba(212,168,95,.3);
+
+}
+
+.secondary{
+
+    border:1px solid rgba(255,255,255,.08);
+
+    background:rgba(255,255,255,.02);
+
+    color:white;
+
+}
+
+.secondary:hover{
+
+    transform:translateY(-5px);
+
+    background:rgba(255,255,255,.05);
+
+}
+
+/* ======================================
+STATS
+====================================== */
+
+.stats{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+
+    gap:18px;
+
+    margin-top:40px;
+
+}
+
+.stat{
+
+    padding:24px;
+
+    border-radius:24px;
+
+    background:
+    linear-gradient(
+    145deg,
+    rgba(255,255,255,.04),
+    rgba(255,255,255,.015)
+    );
+
+    border:1px solid rgba(255,255,255,.06);
+
+    text-align:center;
+
+}
+
+.stat h2{
+
+    font-size:34px;
+
+    color:var(--gold);
+
+    margin-bottom:10px;
+
+    font-family:'Syne',sans-serif;
+
+}
+
+.stat p{
+
+    color:#9ca3af;
+
+}
+
+/* ======================================
+RIGHT CARD
+====================================== */
+
+.card{
+
+    padding:45px;
+
+    border-radius:40px;
+
+    background:
+    linear-gradient(
+    145deg,
+    rgba(255,255,255,.04),
+    rgba(255,255,255,.015)
+    );
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(25px);
+
+    box-shadow:
+    0 30px 80px rgba(0,0,0,.65);
+
+}
+
+/* PROFILE */
+
+.profile{
+
+    display:flex;
+    align-items:center;
+    gap:22px;
+
+    margin-bottom:45px;
+
+}
+
+.profile-circle{
+
+    width:110px;
+    height:110px;
+
+    border-radius:30px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:
+    linear-gradient(
+    145deg,
+    #181818,
+    #0a0a0a
+    );
+
+    border:1px solid rgba(255,255,255,.08);
+
+    font-size:40px;
+    font-weight:700;
+
+    font-family:'Syne',sans-serif;
+
+    color:var(--gold);
+
+}
+
+.profile-info h2{
+
+    font-size:42px;
+    margin-bottom:8px;
+
+    font-family:'Syne',sans-serif;
+
+}
+
+.profile-info p{
+
+    color:#9ca3af;
+
+}
+
+/* ======================================
+GRID BOXES
+====================================== */
+
+.grid-box{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+
+}
+
+.box{
+
+    padding:28px;
+
+    border-radius:28px;
+
+    background:
+    linear-gradient(
+    145deg,
+    rgba(255,255,255,.04),
+    rgba(255,255,255,.015)
+    );
+
+    border:1px solid rgba(255,255,255,.06);
+
+    transition:.35s;
+
+}
+
+.box:hover{
+
+    transform:translateY(-6px);
+
+    border-color:rgba(212,168,95,.2);
+
+}
+
+.box h3{
+
+    font-size:28px;
+    margin-bottom:12px;
+
+    font-family:'Syne',sans-serif;
+
+}
+
+.box p{
+
+    color:#9ca3af;
+
+    line-height:1.8;
+    font-size:14px;
+
+}
+
+/* ======================================
+SKILLS
+====================================== */
+
+.skills-section{
+
+    padding:100px 8%;
+
+}
+
+.section-title{
+
+    font-size:52px;
+
+    font-family:'Syne',sans-serif;
+
+    margin-bottom:18px;
+
+}
+
+.section-sub{
+
+    color:#9ca3af;
+
+    line-height:1.9;
+
+    max-width:700px;
+
+    margin-bottom:45px;
+
+}
+
+.skills{
+
+    display:flex;
+    flex-wrap:wrap;
+    gap:18px;
+
+}
+
+.skill{
+
+    padding:16px 24px;
+
+    border-radius:100px;
+
+    background:
+    linear-gradient(
+    145deg,
+    rgba(255,255,255,.04),
+    rgba(255,255,255,.015)
+    );
+
+    border:1px solid rgba(255,255,255,.06);
+
+    color:#d1d5db;
+
+    transition:.3s;
+
+}
+
+.skill:hover{
+
+    transform:translateY(-4px);
+
+    border-color:rgba(212,168,95,.25);
+
+}
+
+/* ======================================
+PROJECTS
+====================================== */
+
+.projects{
+
+    padding:20px 8% 100px;
+
+}
+
+.project-grid{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+
+    gap:22px;
+
+}
+
+.project{
+
+    padding:30px;
+
+    border-radius:30px;
+
+    background:
+    linear-gradient(
+    145deg,
+    rgba(255,255,255,.04),
+    rgba(255,255,255,.015)
+    );
+
+    border:1px solid rgba(255,255,255,.06);
+
+    transition:.35s;
+
+}
+
+.project:hover{
+
+    transform:translateY(-8px);
+
+    border-color:rgba(212,168,95,.25);
+
+}
+
+.project h3{
+
+    font-size:28px;
+    margin-bottom:15px;
+
+    font-family:'Syne',sans-serif;
+
+}
+
+.project p{
+
+    color:#9ca3af;
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+}
+
+.project a{
+
+    text-decoration:none;
+    color:var(--gold);
+
+}
+
+/* ======================================
+CONTACT
+====================================== */
+
+.contact{
+
+    padding:0 8% 100px;
+
+}
+
+.contact-card{
+
+    padding:55px;
+
+    border-radius:40px;
+
+    text-align:center;
+
+    background:
+    linear-gradient(
+    145deg,
+    rgba(255,255,255,.05),
+    rgba(255,255,255,.02)
+    );
+
+    border:1px solid rgba(255,255,255,.06);
+
+}
+
+.contact-card h2{
+
+    font-size:52px;
+
+    margin-bottom:20px;
+
+    font-family:'Syne',sans-serif;
+
+}
+
+.contact-card p{
+
+    color:#9ca3af;
+
+    margin-bottom:35px;
+
+    line-height:1.9;
+
+}
+
+/* ======================================
+FOOTER
+====================================== */
+
+footer{
+
+    padding:40px;
+
+    text-align:center;
+
+    border-top:1px solid rgba(255,255,255,.05);
+
+    color:#6b7280;
+
+}
+
+/* ======================================
+RESPONSIVE
+====================================== */
+
+@media(max-width:1200px){
+
+.hero-wrapper,
+.project-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.hero h1{
+
+    font-size:72px;
+
+}
+
+.stats{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:700px){
+
+nav ul{
+
+    display:none;
+
+}
+
+.hero{
+
+    padding-top:170px;
+
+}
+
+.hero h1{
+
+    font-size:52px;
+    letter-spacing:-2px;
+
+}
+
+.grid-box{
+
+    grid-template-columns:1fr;
+
+}
+
+.card,
+.contact-card{
+
+    padding:30px;
+
+}
+
+.section-title{
+
+    font-size:38px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="background"></div>
+<div class="grid"></div>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">
+
+HS<span>.</span>
+
+</div>
+
+<ul>
+
+<li><a href="file:///C:/Users/Hariprasath%20S/Downloads/Hari%20protfolio.html#">Home</a></li>
+<li><a href="file:///C:/Users/Hariprasath%20S/Downloads/Hari%20protfolio.html#">Skills</a></li>
+<li><a href="file:///C:/Users/Hariprasath%20S/Downloads/Hari%20protfolio.html#">Projects</a></li>
+<li><a href="file:///C:/Users/Hariprasath%20S/Downloads/Hari%20protfolio.html#">Experience</a></li>
+<li><a href="file:///C:/Users/Hariprasath%20S/Downloads/Hari%20protfolio.html#">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-wrapper">
+
+<!-- LEFT -->
+
+<div>
+
+<div class="tag">
+
+<div class="dot"></div>
+
+Software Engineer Portfolio
+
+</div>
+
+<h1>
+
+Building<br>
+
+<span class="typing">Cloud Infrastructure.</span>
+
+</h1>
+
+<p>
+
+Hariprasath Sridharan is a software engineer specializing in cloud infrastructure, DevOps ecosystems, enterprise automation, and scalable premium digital engineering solutions.
+
+</p>
+
+<div class="buttons">
+
+<a href="https://www.linkedin.com/in/hariprasath-sridharan-b44a26139" target="_blank" class="btn primary">
+
+Explore LinkedIn
+
+</a>
+
+<a href="file:///C:/Users/Hariprasath%20S/Downloads/Hari%20protfolio.html#" class="btn secondary">
+
+View Projects
+
+</a>
+
+</div>
+
+<div class="stats">
+
+<div class="stat">
+
+<h2>5+</h2>
+
+<p>Enterprise Projects</p>
+
+</div>
+
+<div class="stat">
+
+<h2>AWS</h2>
+
+<p>Cloud Focused</p>
+
+</div>
+
+<div class="stat">
+
+<h2>24/7</h2>
+
+<p>Automation Mindset</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- RIGHT -->
+
+<div class="card">
+
+<div class="profile">
+
+<div class="profile-circle">
+
+HS
+
+</div>
+
+<div class="profile-info">
+
+<h2>Hariprasath</h2>
+
+<p>
+
+Software Engineer • Cloud • DevOps
+
+</p>
+
+</div>
+
+</div>
+
+<div class="grid-box">
+
+<div class="box">
+
+<h3>AWS</h3>
+
+<p>
+
+Building scalable cloud-native infrastructure and deployment systems.
+
+</p>
+
+</div>
+
+<div class="box">
+
+<h3>DevOps</h3>
+
+<p>
+
+CI/CD pipelines, automation workflows,Jenkins, Kubernetes, Docker and orchestration systems.
+
+</p>
+
+</div>
+
+<div class="box">
+
+<h3>Automation</h3>
+
+<p>
+
+Creating modern enterprise automation ecosystems with efficiency.
+
+</p>
+
+</div>
+
+<div class="box">
+
+<h3>Innovation</h3>
+
+<p>
+
+Focused on elegant architecture and futuristic engineering systems.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section class="skills-section">
+
+<h2 class="section-title">
+
+Core Technologies
+
+</h2>
+
+<p class="section-sub">
+
+Advanced technologies and tools used to build scalable cloud-native systems and modern digital engineering solutions.
+
+</p>
+
+<div class="skills">
+
+<div class="skill">AWS</div>
+<div class="skill">DevOps</div>
+<div class="skill">Docker</div>
+<div class="skill">Linux</div>
+<div class="skill">Python</div>
+<div class="skill">CI/CD</div>
+<div class="skill">Automation</div>
+<div class="skill">Cloud Architecture</div>
+<div class="skill">Kubernetes</div>
+<div class="skill">Git</div>
+<div class="skill">IAAS,PAAS,SAAS</div>
+<div class="skill">Monitoring</div>
+<div class="skill">Datadog</div>
+<div class="skill">Terraform</div>
+<div class="skill">Ansible</div>
+
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section class="projects">
+
+<h2 class="section-title">
+
+Featured Projects
+
+</h2>
+
+<p class="section-sub">
+
+Selected projects showcasing cloud engineering, automation systems, and scalable infrastructure solutions.
+
+</p>
+
+<div class="project-grid">
+
+<div class="project">
+
+<h3>Cloud Deployment System</h3>
+
+<p>
+
+Enterprise-grade cloud deployment workflow with automation and scalable infrastructure architecture.
+
+</p>
+
+<a href="file:///C:/Users/Hariprasath%20S/Downloads/Hari%20protfolio.html#">
+
+View Project →
+
+</a>
+
+</div>
+
+<div class="project">
+
+<h3>CI/CD Pipeline</h3>
+
+<p>
+
+Modern DevOps pipeline integrating deployment by useing Jenkins, testingby Maven, and infrastructure monitoring by Datadog.
+
+</p>
+
+<a href="file:///C:/Users/Hariprasath%20S/Downloads/Hari%20protfolio.html#">
+
+View Project →
+
+</a>
+
+</div>
+
+<div class="project">
+
+<h3>Automation Platform</h3>
+
+<p>
+
+Scalable automation ecosystem focused on enterprise workflows and operational efficiency.
+
+</p>
+
+<a href="file:///C:/Users/Hariprasath%20S/Downloads/Hari%20protfolio.html#">
+
+View Project →
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact">
+
+<div class="contact-card">
+
+<h2>
+
+Let’s Build Something Amazing
+
+</h2>
+
+<p>
+
+Interested in cloud engineering, automation, or scalable infrastructure projects? Let’s connect and create premium digital experiences.
+
+</p>
+
+<div class="buttons" style="justify-content:center;">
+
+<a href="https://www.linkedin.com/in/hariprasath-sridharan-b44a26139" target="_blank" class="btn primary">
+
+Connect on LinkedIn
+
+</a>
+
+<a href="file:///C:/Users/Hariprasath%20S/Downloads/Hari%20protfolio.html#" class="btn secondary">
+
+Contact Me
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Hariprasath Sridharan — Software Professional Portfolio.
+
+</footer>
+
+<!-- ======================================
+TYPING SCRIPT
+====================================== -->
+
+<script>
+
+const words = [
+
+    "Future-Ready Systems.",
+    "Cloud Infrastructure.",
+    "Premium Experiences.",
+    "DevOps Solutions.",
+    "Enterprise Automation."
+
+];
+
+let wordIndex = 0;
+let charIndex = 0;
+
+const typingText = document.querySelector(".typing");
+
+function typeEffect(){
+
+    if(charIndex < words[wordIndex].length){
+
+        typingText.textContent += words[wordIndex].charAt(charIndex);
+
+        charIndex++;
+
+        setTimeout(typeEffect,80);
+
+    }
+
+    else{
+
+        setTimeout(deleteEffect,1800);
+
+    }
+
+}
+
+function deleteEffect(){
+
+    if(charIndex > 0){
+
+        typingText.textContent =
+        words[wordIndex].substring(0,charIndex-1);
+
+        charIndex--;
+
+        setTimeout(deleteEffect,40);
+
+    }
+
+    else{
+
+        wordIndex++;
+
+        if(wordIndex >= words.length){
+
+            wordIndex = 0;
+
+        }
+
+        setTimeout(typeEffect,400);
+
+    }
+
+}
+
+typeEffect();
+
+</script>
+
+
+</body></html>
